@@ -1,16 +1,59 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**itsokanozer/itsokanozer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Okan Özer
 
-Here are some ideas to get you started:
+### AI & Automation Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Building intelligent systems that turn complex workflows into simple, reliable software.**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1A1B27?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+</div>
+
+---
+
+## About me
+
+I'm a computer programming student and independent developer from Türkiye. My focus is practical AI, intelligent automation and software that solves real-world problems.
+
+I enjoy connecting language models, APIs, databases and business workflows into systems that are useful, maintainable and reliable.
+
+## Currently building
+
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| **Freya AI** | Personal AI assistant, multi-agent workflows, tools and persistent memory | In development |
+| **Freya Trader** | Algorithmic trading research, market data, backtesting and risk management | Research & testing |
+| **Workflow Automation** | Data processing, reporting, API integrations and repetitive task automation | In development |
+
+## Technical interests
+
+- **AI engineering:** LLM integrations, tool use and autonomous agents
+- **Automation:** Python, API integrations, browser workflows and data processing
+- **Data:** SQLite, structured data and reporting
+- **Infrastructure:** Linux, Git, deployment and monitoring
+- **Quantitative research:** Strategy evaluation, paper trading and risk controls
+
+## My approach
+
+```text
+Understand the problem
+    └── Design a simple solution
+          └── Automate what is repetitive
+                └── Test, measure and improve
+```
+
+I believe good software is not just about writing code. It's about solving the right problem, making it dependable and improving it continuously.
+
+---
+
+<div align="center">
+
+**Always learning. Always building.**
+
+*Türkiye · AI · Automation · Software Development*
+
+</div>
