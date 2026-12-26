@@ -21,13 +21,22 @@ I'm a computer programming student and independent developer from Türkiye. My f
 
 I enjoy connecting language models, APIs, databases and business workflows into systems that are useful, maintainable and reliable.
 
-## Currently building
+## Freya Labs — project portfolio
 
 | Project | Focus | Status |
 | :--- | :--- | :--- |
 | **Freya AI** | Personal AI assistant, multi-agent workflows, tools and persistent memory | In development |
 | **Freya Trader** | Algorithmic trading research, market data, backtesting and risk management | Research & testing |
-| **Workflow Automation** | Data processing, reporting, API integrations and repetitive task automation | In development |
+| **Freya Business / Reports** | Local invoice reconciliation, Excel reporting and a Turkish desktop dashboard | v0.2 pilot candidate |
+| **Freya Excel Tools** | Small, local-first spreadsheet utilities | Planned |
+
+Commercial projects are developed privately. Public releases will be listed here when they are ready.
+
+## Development principles
+
+- Ship small, testable improvements and maintain clear release notes.
+- Keep sensitive business data and credentials out of repositories.
+- Validate useful products with pilot users before commercial release.
 
 ## Technical interests
 
